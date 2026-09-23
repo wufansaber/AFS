@@ -1,0 +1,11 @@
+{
+  "max_abs_defocus_um": 20.0,
+  "max_abs_single_grid_shift_um": 7.053079228338599,
+  "max_a_b_grid_separation_um": 14.106158456677198,
+  "focus_energy_min_nj": 0.039381431172658056,
+  "focus_energy_max_nj": 0.4967652076754306,
+  "normal_energy_min_nj": 0.21332745405947354,
+  "normal_energy_max_nj": 0.6548853162589835,
+  "nsc_min": -0.6386187182620384,
+  "nsc_max": 0.5903493624110827
+}

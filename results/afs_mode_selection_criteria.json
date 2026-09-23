@@ -1,0 +1,44 @@
+{
+  "basis": {
+    "ppt_supplied": "mode behavior and qualitative use cases",
+    "engineering_starting_values": "20% capture-range margin, 0.3x bandwidth, 0.5x actuator velocity"
+  },
+  "common_validity_gates": {
+    "hard_abs_defocus_limit_um": 20.0,
+    "recommended_abs_defocus_limit_um": 16.0,
+    "focus_accuracy_target_nm": 30.0,
+    "recommended_normal_signal_window_counts": [
+      15000,
+      30000
+    ],
+    "minimum_design_wafer_reflectivity_percent": 5.0
+  },
+  "conventional_autofocus": {
+    "recommended_max_topography_frequency_hz": 30.0,
+    "frequency_formula": "f_topography = scan_speed / spatial_period",
+    "recommended_max_vertical_command_speed_um_s": 4000.0,
+    "velocity_formula": "v_z = scan_speed * abs(dz/dx)",
+    "select_when": [
+      "local topography is the desired focus surface",
+      "scribe-to-die transitions do not create unacceptable focus excursions or false defects",
+      "frequency, capture-range, and actuator margins all pass"
+    ]
+  },
+  "active_die_focus": {
+    "select_when": [
+      "die/scribe regions are available from the recipe and registration is valid",
+      "scribe transitions create unacceptable conventional-AF motion, residual error, or false defects",
+      "focus hold through the scribe region remains inside the recommended capture margin"
+    ],
+    "hold_margin_formula": "abs(drift_rate)*freeze_time + entry_error + registration_error < recommended_capture_limit"
+  },
+  "planar_autofocus": {
+    "select_when": [
+      "the inspection target is a selected plane rather than local surface topography",
+      "a current, registered pre-map is available",
+      "combined pre-map, registration, and drift uncertainty meets the focus-error budget",
+      "the complete feedforward trajectory stays inside the recommended capture margin"
+    ],
+    "uncertainty_formula": "sqrt(sigma_map^2 + sigma_registration^2 + sigma_drift^2) <= focus_accuracy_target"
+  }
+}

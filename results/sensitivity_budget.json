@@ -1,0 +1,36 @@
+{
+  "detection_chain_assumptions": {
+    "adc_bits": 16,
+    "adc_enob": 14.0,
+    "accuracy_sigma_multiplier": 3.0
+  },
+  "sensitivity_chain": {
+    "adc_bits_assumption": 16,
+    "adc_enob_assumption": 14.0,
+    "adc_full_scale_codes": 65535,
+    "normal_signal_counts": 21000.0,
+    "normal_signal_fraction_of_adc_full_scale": 0.3204394598306249,
+    "grid_shift_um_per_um_defocus": 0.35265396141692995,
+    "grid_shift_for_30nm_nm": 10.579618842507898,
+    "one_channel_normalized_slope_per_um": 0.017632698070846498,
+    "nsc_slope_per_um": 0.035265396141692995,
+    "nsc_change_for_30nm": 0.0010579618842507898,
+    "one_focus_channel_counts_change_for_30nm": 11.108599784633293,
+    "focus_AB_differential_counts_change_for_30nm": 22.217199569266587,
+    "ideal_adc_quantization_equivalent_nm_rms": 0.6163271790820566,
+    "enob_quantization_equivalent_nm_rms": 2.4653087163282263,
+    "conservative_total_accuracy_budget_nm_rms": 10.0,
+    "proposed_budget_rss_nm_rms": 9.695359714832659,
+    "proposed_sensor_chain_budget_nm_rms": 5.0990195135927845,
+    "required_combined_noise_per_input_counts_rms": 2.3882771916375294,
+    "design_linear_half_range_um": 20.0,
+    "first_peak_half_range_um": 28.356409098088548,
+    "linear_range_inside_first_peak": true,
+    "optical_calibration_nm_rms": 4.0,
+    "source_PD_speckle_nm_rms": 4.0,
+    "analog_electronics_nm_rms": 3.0,
+    "ADC_quantization_nm_rms": 1.0,
+    "servo_dynamic_nm_rms": 6.0,
+    "mechanical_thermal_nm_rms": 4.0
+  }
+}

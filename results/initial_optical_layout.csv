@@ -1,0 +1,22 @@
+﻿order,branch,component,role,effective_focal_length_mm,unfolded_spacing_initial_mm,basis
+1,source A/B,OSRAM cyan LED A and LED B (485-500 nm),time-separated illumination,,,selected component
+2,source A/B,aspheric condenser,collect each LED,6.0,6.0,assumption
+3,source A/B,90 mm lens,form extended source at AF aperture,90.0,40.0,source focal / assumed spacing
+4,source merge,AF prism + A/B turning mirrors,place A/B on opposite pupil halves,,90.0,source topology / assumed spacing
+5,source common,source 60 mm lens,collimate source illumination into relay,60.0,60.0,source focal / focal spacing
+6,source common,projection grid (28 bars),encode 1-D grid,,60.0,source count / focal spacing
+7,relay common,relay beam splitter,inject source; extract wafer return,,5.0,source topology / assumed spacing
+8,relay common,movable focus-offset lens,set servo focus height,200.0,195.0,legacy 200 mm name / assumption
+9,relay common,M1A-M2A-M3A fold mirrors,fold relay without optical power,,150.0,source topology / assumed unfolded length
+10,relay common,AF doublet,relay AF pupil and field,100.0,150.0,source topology / assumed focal
+11,objective,AF beam splitter,couple AF into ideal objective,,100.0,source topology / assumed spacing
+12,objective,ideal thin objective,"f=30 mm, NA=0.4; project grid and collect reflection",30.0,,user design input; ideal-lens model
+13,sample,wafer,AF NA 0.4; Z displacement produces parallax shift,,,user design input NA; working distance TBD
+14,return common,objective + relay (reverse),re-image reflected A/B grids,,,reciprocity
+15,return split,50/50 cube beam splitter,split Focus and Normal powers,,,source
+16,Focus,analyzer/return grid,half-bar-offset grid converts shift to power,,,source
+17,Focus,return 60 mm lens,focus A/B images onto bicell,60.0,60.0,source focal / focal spacing
+18,Focus,Focus AFSB bicell,measure Fa and Fb,,60.0,source topology / focal spacing
+19,Normal,fold mirror,bypass analyzer grid,,,source topology
+20,Normal,normal 60 mm lens,focus source aperture onto bicell,60.0,60.0,source focal / focal spacing
+21,Normal,Normal AFSB bicell,measure Na and Nb,,60.0,source topology / focal spacing

@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tmp/
+.codex_tmp/
+参考资料/
+~$*.docx

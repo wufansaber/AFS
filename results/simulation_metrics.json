@@ -1,0 +1,9 @@
+{
+  "open_loop_rms_um": 0.40961481166987695,
+  "closed_loop_rms_um": 0.04210521034800715,
+  "nsc_slope_per_um": 0.03528067565475612,
+  "max_abs_residual_um": 0.10291441142717904,
+  "design_focus_accuracy_um": 0.03,
+  "rms_meets_30nm_design_accuracy": false,
+  "peak_meets_30nm_design_accuracy": false
+}

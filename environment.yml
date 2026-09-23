@@ -1,0 +1,11 @@
+name: fourier-filter
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10,<3.14
+  - numpy>=1.26
+  - scipy>=1.11
+  - matplotlib>=3.8
+  - pyyaml>=6
+  - pytest>=8
+
